@@ -5,7 +5,8 @@
       "namespace": "android_app",
       "package_name": "io.github.mircoso.freepdfsigner",
       "sha256_cert_fingerprints": [
-        "B0:1F:5E:6C:15:2A:1D:82:56:3B:17:30:A1:A6:DE:8C:21:73:55:9F:5B:56:2D:FA:F3:E6:B2:D3:47:C4:24:BF"
+        "B0:1F:5E:6C:15:2A:1D:82:56:3B:17:30:A1:A6:DE:8C:21:73:55:9F:5B:56:2D:FA:F3:E6:B2:D3:47:C4:24:BF",
+        "08:69:35:C3:02:F2:53:3D:AA:E0:0D:FA:C1:45:2A:EA:D9:6A:DB:B7:1B:52:8F:BC:84:D2:AB:14:3B:BD:7A:F1"
       ]
     }
   }
